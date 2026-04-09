@@ -1,0 +1,26 @@
+{
+  "snacks": [
+    { "id": "snk-1", "name": "Veg Puff", "price": 25, "ordersCount": 18, "category": "Bakery" },
+    { "id": "snk-2", "name": "Paneer Roll", "price": 45, "ordersCount": 12, "category": "Rolls" },
+    { "id": "snk-3", "name": "Cold Coffee", "price": 60, "ordersCount": 10, "category": "Beverages" },
+    { "id": "snk-4", "name": "Masala Sandwich", "price": 50, "ordersCount": 15, "category": "Sandwiches" },
+    { "id": "snk-5", "name": "Chocolate Muffin", "price": 35, "ordersCount": 9, "category": "Desserts" },
+    { "id": "snk-6", "name": "Fresh Lime Soda", "price": 30, "ordersCount": 7, "category": "Beverages" }
+  ],
+  "students": [
+    { "id": "stu-1", "name": "Aarav Sharma", "referralCode": "AARAV847", "totalSpent": 230 },
+    { "id": "stu-2", "name": "Diya Verma", "referralCode": "DIYA519", "totalSpent": 155 },
+    { "id": "stu-3", "name": "Kabir Mehta", "referralCode": "KABIR246", "totalSpent": 320 }
+  ],
+  "orders": [
+    { "id": "ord-1", "studentId": "stu-1", "snackId": "snk-1", "quantity": 2, "payableAmount": 50, "createdAt": "2026-04-05T10:30:00.000Z" },
+    { "id": "ord-2", "studentId": "stu-1", "snackId": "snk-4", "quantity": 1, "payableAmount": 50, "createdAt": "2026-04-06T11:45:00.000Z" },
+    { "id": "ord-3", "studentId": "stu-1", "snackId": "snk-3", "quantity": 2, "payableAmount": 120, "createdAt": "2026-04-07T09:15:00.000Z" },
+    { "id": "ord-4", "studentId": "stu-2", "snackId": "snk-2", "quantity": 1, "payableAmount": 45, "createdAt": "2026-04-06T08:00:00.000Z" },
+    { "id": "ord-5", "studentId": "stu-2", "snackId": "snk-5", "quantity": 2, "payableAmount": 70, "createdAt": "2026-04-07T13:20:00.000Z" },
+    { "id": "ord-6", "studentId": "stu-2", "snackId": "snk-6", "quantity": 1, "payableAmount": 30, "createdAt": "2026-04-07T16:10:00.000Z" },
+    { "id": "ord-7", "studentId": "stu-3", "snackId": "snk-3", "quantity": 3, "payableAmount": 180, "createdAt": "2026-04-04T14:00:00.000Z" },
+    { "id": "ord-8", "studentId": "stu-3", "snackId": "snk-2", "quantity": 2, "payableAmount": 90, "createdAt": "2026-04-06T12:30:00.000Z" },
+    { "id": "ord-9", "studentId": "stu-3", "snackId": "snk-1", "quantity": 2, "payableAmount": 50, "createdAt": "2026-04-07T17:05:00.000Z" }
+  ]
+}
